@@ -1,0 +1,134 @@
+/* remember that style sheets cascade, so whatever is on the bottom will override whats on top. Don't have multiple statements for the same element. Organization and hierarchy are key, start with larger elements and work your way down.
+
+Do they best you can with this, talk with each other and help each other. Most colors and fonts are provided for you. Use adobe color to find the other colors from the sample image.*/
+
+*{
+    margin: 0;
+
+}
+html {
+    background-color: #F3994D;
+    margin: 0 150px;
+}
+body {
+    
+    margin: 0 auto;
+    padding-top: 15px;
+    background-color: #CDE3F1;
+}
+
+.wrap {
+    padding: 0 40px;
+}
+
+.wrap p{
+    font-family: 'lato';
+    font-weight: 400;
+    font-size: 15px;
+    text-align: justify;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+}
+nav a {    
+    font-family: 'josefin sans';
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    
+    color:#047f8c;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'josefin sans';
+    font-weight: 600;
+    font-size: 37px;
+    text-transform: uppercase;
+    padding: 30px 0;  
+}
+
+h1 a{
+    text-decoration: none;
+    color: #3a400c;
+}
+
+h3 {
+    font-family: 'josefin sans';
+    font-weight: 600;
+    font-size: 18px;
+    color: #047f8c;
+    padding: 20px 0;
+
+}
+
+h2 {
+    font-family: 'lato';
+    font-weight: 700;
+    font-size: 22.5px;
+    padding: 15px 0;
+}
+article img {
+    margin: auto;
+    width: 100%;
+    height: auto;
+    padding:15px 0;
+}
+
+aside img{
+    width: 25%;
+    height: auto;
+}
+
+ul li a{
+    font-family: 'josefin sans';
+    font-weight: 600;
+    font-size: 16px;
+    color: #3a400c;
+    text-decoration: none;
+}
+
+footer{
+    background-color: #04adbf;
+    height: 125px;
+    margin-top:20px;
+}
+footer p{
+    padding-top: 25px;
+    letter-spacing: 3px;
+    text-align: center;
+    font-family: lato;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+footer p a{
+    text-decoration: none;
+    color: #3a400c;
+}
+
+footer hr{
+  width: 1600px; 
+  margin: 0 auto; 
+}
+
+.social-links{
+    display: flex;
+    justify-content: center;
+    gap:70px;
+    padding:10px 0;
+    font-family: josefin sans;
+    font-weight:600;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.social-links a{
+    text-decoration: none;
+    color: #3a400c;
+}
+
+
